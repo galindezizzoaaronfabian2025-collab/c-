@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+int main(void) {
+        int l, a, p;
+        printf("inserisci il lato/n");
+        scanf("%d , %l");
+        a = l*l;
+        p = l*4;
+        printf("laria del quadrato e %d cmq e il perimetro del quadrato é %d cm", a,p
+              );
+        return 0;
+            }
+   
